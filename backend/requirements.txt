@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+python-multipart
+easyocr
+pillow
+opencv-python
+numpy
+pytest
+hypothesis
+bcrypt
+groq
+reportlab
+slowapi
